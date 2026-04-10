@@ -110,7 +110,7 @@ export default function HeroSection() {
           className="text-[#38BDF8] font-[family-name:var(--font-barlow)] text-xs tracking-[0.5em] uppercase mb-6"
           style={{ opacity: 0, animation: "fadeUp 0.8s ease 0.2s forwards" }}
         >
-          Złotniczki k. Poznania — sezon maj–wrzesień
+          Złotniczki 12, Puszcza Zielonka — sezon maj–wrzesień
         </p>
 
         {/* Main headline */}
@@ -142,7 +142,7 @@ export default function HeroSection() {
           <div className="h-px w-16 bg-[#38BDF8] opacity-60" />
           <div className="w-1.5 h-1.5 rounded-full bg-[#38BDF8]" />
           <p className="text-sky-200 text-xs tracking-[0.35em] uppercase font-[family-name:var(--font-barlow)]">
-            Kajaki · Rowery wodne · Przygoda
+            Kajaki · Rowerki wodne · Puszcza Zielonka
           </p>
           <div className="w-1.5 h-1.5 rounded-full bg-[#38BDF8]" />
           <div className="h-px w-16 bg-[#38BDF8] opacity-60" />
@@ -153,8 +153,8 @@ export default function HeroSection() {
           className="text-sky-100/80 font-[family-name:var(--font-barlow)] text-base md:text-lg max-w-lg mx-auto leading-relaxed mb-10"
           style={{ opacity: 0, animation: "fadeUp 0.8s ease 1.2s forwards" }}
         >
-          Wypożycz kajak lub rower wodny i odkryj piękno jeziora pod Poznaniem.
-          Idealne dla rodzin, par i grup znajomych.
+          Wypożycz kajak lub rowerek wodny i odkryj piękno Puszczy Zielonka.
+          Jesteśmy w samym sercu natury — Złotniczki 12, Pobiedziska.
         </p>
 
         {/* CTA buttons */}

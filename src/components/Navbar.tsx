@@ -66,7 +66,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="tel:+48600000000"
+          href="tel:+48663524788"
           className="hidden md:flex items-center gap-2 bg-[#F97316] hover:bg-[#EA6C0A] text-white font-[family-name:var(--font-barlow-condensed)] font-bold text-sm uppercase tracking-widest px-6 py-3 rounded-full transition-all duration-200 cursor-pointer shadow-lg shadow-orange-500/20 hover:shadow-orange-500/40 hover:scale-105"
         >
           <Phone className="w-4 h-4" />
@@ -101,7 +101,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+48600000000"
+            href="tel:+48663524788"
             className="flex items-center justify-center gap-2 bg-[#F97316] text-white font-[family-name:var(--font-barlow-condensed)] font-bold uppercase tracking-wider px-6 py-3 rounded-full cursor-pointer mt-2"
           >
             <Phone className="w-4 h-4" />

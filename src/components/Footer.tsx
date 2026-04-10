@@ -20,7 +20,7 @@ export default function Footer() {
             </span>
           </div>
           <p className="font-[family-name:var(--font-barlow)] text-sky-300 text-sm leading-relaxed max-w-xs">
-            Wypożyczalnia kajaków i rowerów wodnych w samym sercu natury — Złotniczki koło Poznania.
+            Wypożyczalnia kajaków i rowerków wodnych w sercu Puszczy Zielonka — Złotniczki 12, Pobiedziska.
           </p>
           <div className="mt-6 flex gap-3">
             {/* Facebook */}
@@ -68,11 +68,13 @@ export default function Footer() {
           <div className="space-y-4 font-[family-name:var(--font-barlow)] text-sky-300 text-sm">
             <div className="flex items-start gap-3">
               <MapPin className="w-4 h-4 text-[#38BDF8] flex-shrink-0 mt-0.5" />
-              <span>Złotniczki, Tarnowo Podgórne<br/>62-080, k. Poznania</span>
+              <span>Złotniczki 12<br/>62-010 Pobiedziska, Puszcza Zielonka</span>
             </div>
             <div className="flex items-center gap-3">
               <Phone className="w-4 h-4 text-[#38BDF8] flex-shrink-0" />
-              <a href="tel:+48600000000" className="hover:text-white transition-colors cursor-pointer">+48 600 000 000</a>
+              <a href="tel:+48663524788" className="hover:text-white transition-colors cursor-pointer">663 524 788</a>
+              <span className="text-sky-500">·</span>
+              <a href="tel:+48667203057" className="hover:text-white transition-colors cursor-pointer">667 203 057</a>
             </div>
             <div className="flex items-start gap-3">
               <Clock className="w-4 h-4 text-[#38BDF8] flex-shrink-0 mt-0.5" />
@@ -89,7 +91,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Szuwarek — Złotniczki k. Poznania
           </p>
           <p className="font-[family-name:var(--font-barlow)] text-sky-500 text-xs">
-            Wypożyczalnia kajaków i rowerów wodnych
+            Kajaki i rowerki wodne · Puszcza Zielonka
           </p>
         </div>
       </div>

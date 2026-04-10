@@ -17,14 +17,14 @@ const barlow = Barlow({
 });
 
 export const metadata: Metadata = {
-  title: "Szuwarek – Wypożyczalnia Kajaków i Rowerów Wodnych | Złotniczki k. Poznania",
+  title: "Szuwarek – Kajaki i Rowerki Wodne | Złotniczki, Puszcza Zielonka",
   description:
-    "Szuwarek — wypożyczalnia kajaków i rowerów wodnych w Złotniczkach koło Poznania. Spędź niezapomniany czas na wodzie z rodziną lub znajomymi. Otwarte codziennie od maja do września.",
+    "Szuwarek — wypożyczalnia kajaków i rowerków wodnych w Złotniczkach (Puszcza Zielonka). Spędź niezapomniany czas na wodzie z rodziną lub znajomymi. Tel: 663 524 788.",
   keywords:
-    "wypożyczalnia kajaków Poznań, rowery wodne Złotniczki, kajaki Tarnowo Podgórne, wypożyczalnia sprzętu wodnego, kajaki nad jeziorem Poznań",
+    "wypożyczalnia kajaków Pobiedziska, rowerki wodne Złotniczki, kajaki Puszcza Zielonka, wypożyczalnia sprzętu wodnego Poznań, szlak kajakowy Puszcza Zielonka",
   openGraph: {
-    title: "Szuwarek – Wypożyczalnia Kajaków i Rowerów Wodnych",
-    description: "Kajaki i rowery wodne w Złotniczkach k. Poznania. Rodzinna przygoda na wodzie — otwarte codziennie!",
+    title: "Szuwarek – Kajaki i Rowerki Wodne | Puszcza Zielonka",
+    description: "Kajaki i rowerki wodne w Złotniczkach, Puszcza Zielonka. Rodzinna przygoda na wodzie — zadzwoń: 663 524 788!",
     locale: "pl_PL",
     type: "website",
   },
@@ -34,13 +34,15 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Szuwarek",
-  description: "Wypożyczalnia kajaków i rowerów wodnych w Złotniczkach koło Poznania.",
+  name: "Szuwarek kajaki i rowerki wodne",
+  description: "Wypożyczalnia kajaków i rowerków wodnych w Złotniczkach, Puszcza Zielonka.",
+  telephone: "+48663524788",
+  email: "szuwarek.kajaki@interia.pl",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Złotniczki",
-    addressLocality: "Tarnowo Podgórne",
-    postalCode: "62-080",
+    streetAddress: "Złotniczki 12",
+    addressLocality: "Pobiedziska",
+    postalCode: "62-010",
     addressCountry: "PL",
   },
   openingHoursSpecification: {

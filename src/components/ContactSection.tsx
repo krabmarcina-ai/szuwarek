@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Phone, Clock, Mail } from "lucide-react";
+import { MapPin, Phone, Clock, Mail, ExternalLink } from "lucide-react";
 import { useScrollReveal } from "@/lib/hooks";
 
 const HOURS = [
@@ -40,7 +40,7 @@ export default function ContactSection() {
             Kontakt
           </h2>
           <p className="font-[family-name:var(--font-barlow)] text-slate-500 text-lg max-w-lg mx-auto">
-            Jesteśmy w Złotniczkach koło Poznania. Przyjedź do nas lub zadzwoń — zawsze chętnie pomożemy.
+            Jesteśmy w sercu Puszczy Zielonka. Przyjedź, zadzwoń lub napisz — zawsze chętnie pomożemy.
           </p>
         </div>
 
@@ -65,9 +65,9 @@ export default function ContactSection() {
               <div>
                 <div className="font-[family-name:var(--font-barlow-condensed)] font-bold text-xl text-[#0C4A6E] mb-1">Adres</div>
                 <div className="font-[family-name:var(--font-barlow)] text-slate-600 leading-relaxed">
-                  Złotniczki, ul. Nad Jeziorem<br />
-                  62-080 Tarnowo Podgórne<br />
-                  <span className="text-[#0EA5E9] font-medium">k. Poznania</span>
+                  Złotniczki 12<br />
+                  62-010 Pobiedziska<br />
+                  <span className="text-[#0EA5E9] font-medium">Puszcza Zielonka</span>
                 </div>
               </div>
             </div>
@@ -80,12 +80,28 @@ export default function ContactSection() {
               <div>
                 <div className="font-[family-name:var(--font-barlow-condensed)] font-bold text-xl text-[#0C4A6E] mb-1">Telefon</div>
                 <a
-                  href="tel:+48600000000"
+                  href="tel:+48663524788"
                   className="font-[family-name:var(--font-barlow)] font-semibold text-xl text-[#0EA5E9] hover:text-[#0284C7] transition-colors cursor-pointer"
                 >
-                  +48 600 000 000
+                  663 524 788
                 </a>
-                <div className="font-[family-name:var(--font-barlow)] text-slate-400 text-sm mt-0.5">Zadzwoń lub napisz SMS</div>
+                <div className="font-[family-name:var(--font-barlow)] text-slate-400 text-sm mt-0.5">lub <a href="tel:+48667203057" className="hover:text-[#0EA5E9] transition-colors cursor-pointer">667 203 057</a> · SMS też działa</div>
+              </div>
+            </div>
+
+            {/* Email */}
+            <div className="bg-white rounded-2xl p-6 flex items-start gap-4 shadow-sm hover:shadow-md transition-shadow duration-300 group">
+              <div className="w-12 h-12 rounded-xl bg-[#E0F2FE] flex items-center justify-center flex-shrink-0 group-hover:bg-[#0EA5E9] transition-colors duration-300">
+                <Mail className="w-6 h-6 text-[#0EA5E9] group-hover:text-white transition-colors duration-300" />
+              </div>
+              <div>
+                <div className="font-[family-name:var(--font-barlow-condensed)] font-bold text-xl text-[#0C4A6E] mb-1">Email</div>
+                <a
+                  href="mailto:szuwarek.kajaki@interia.pl"
+                  className="font-[family-name:var(--font-barlow)] text-[#0EA5E9] hover:text-[#0284C7] transition-colors cursor-pointer"
+                >
+                  szuwarek.kajaki@interia.pl
+                </a>
               </div>
             </div>
 
@@ -121,11 +137,18 @@ export default function ContactSection() {
                 Zarezerwuj sprzęt telefonicznie lub pojaw się na miejscu. Sprzęt dla grup prosimy rezerwować z wyprzedzeniem.
               </p>
               <a
-                href="tel:+48600000000"
+                href="tel:+48663524788"
                 className="inline-flex items-center gap-2 bg-[#F97316] hover:bg-[#EA6C0A] text-white font-[family-name:var(--font-barlow-condensed)] font-bold uppercase tracking-widest px-6 py-3 rounded-full transition-all duration-200 cursor-pointer hover:scale-105 shadow-lg"
               >
                 <Phone className="w-4 h-4" />
-                Zadzwoń: +48 600 000 000
+                663 524 788
+              </a>
+              <a
+                href="tel:+48667203057"
+                className="inline-flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white font-[family-name:var(--font-barlow-condensed)] font-semibold uppercase tracking-wider px-6 py-2.5 rounded-full transition-all duration-200 cursor-pointer text-sm"
+              >
+                <Phone className="w-3.5 h-3.5" />
+                667 203 057
               </a>
             </div>
           </div>
@@ -155,10 +178,10 @@ export default function ContactSection() {
                     Szuwarek
                   </div>
                   <div className="font-[family-name:var(--font-barlow)] text-slate-500 text-sm mb-4">
-                    Złotniczki k. Poznania
+                    Złotniczki 12, Pobiedziska
                   </div>
                   <a
-                    href="https://maps.google.com/?q=Złotniczki+Tarnowo+Podgórne"
+                    href="https://maps.google.com/?q=Złotniczki+12+Pobiedziska"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-[#0EA5E9] hover:bg-[#0284C7] text-white font-[family-name:var(--font-barlow-condensed)] font-bold text-sm uppercase tracking-wider px-5 py-2.5 rounded-full transition-colors duration-200 cursor-pointer"

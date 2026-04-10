@@ -144,7 +144,7 @@ export default function HowItWorksSection() {
                 Czekamy na Ciebie!
               </h3>
               <a
-                href="tel:+48600000000"
+                href="tel:+48663524788"
                 className="inline-flex items-center gap-2 bg-[#F97316] hover:bg-[#EA6C0A] text-white font-[family-name:var(--font-barlow-condensed)] font-bold uppercase tracking-widest px-8 py-3 rounded-full transition-all duration-200 cursor-pointer hover:scale-105 shadow-xl shadow-orange-600/30"
               >
                 <Phone className="w-4 h-4" />
